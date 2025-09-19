@@ -39,6 +39,7 @@ setup(
     install_requires=[
         "Flask>=2.0.0",
         "Werkzeug>=2.0.0",
+        "requests>=2.0.0",
     ],
     extras_require={
         "dev": [
